@@ -48,18 +48,21 @@ php artisan key:generate
 ```
 
 * 修改 `Laravel 5` 应用命名空间：
+
 >    在安装 Laravel 后，你可以「命名」你的应用程序。默认情况下，`app` 的目录是在 `App` 的命名空间 下，通过 `Composer` 使用 `PSR-4` 自动载入规范 自动加载。不过，你可以轻松地通过 `Artisan` 命令 `app:name` 来修改命名空间，以配合你的应用程序名称。
 ```bash
 php artisan app:name Douyasi
 ```
 
 * 配置缓存：
+
 >    为了让你的的应用程序提升一些速度，你可以使用 `Artisan` 命令 `config:cache` 将所有的配置文件缓存到单一文件。通过命令会将所有的配置选项合并成一个文件，让框架能够快速加载。
 ```bash
 php artisan config:cache
 ```
 
 * 维护模式：
+
 >   当你的应用程序处于维护模式时，所有的路由都会指向一个自定的视图。当你要更新或维护网站时，「关闭」整个网站是很简单的。维护模式会检查包含在应用程序的默认中间件堆栈。如果应用程序处于维护模式，`HttpException` 会抛出 `503` 的状态码。
 启用维护模式，只需要执行 `Artisan` 命令 `down`：
 ```bash
@@ -72,6 +75,7 @@ php artisan up
 维护模式响应的默认模板放在 `resources/views/errors/503.blade.php` 。 
 
 * 获取特定 `Artisan` 命令帮助：
+
 >    每个命令都包含一个显示并描述这个命令能够接受哪些参数和选项的「帮助画面」。要浏览帮助画面，只需要在命令名称前面加上 help 即可，如要获取 `migrate` 命令帮助：
 ```bash
 php artisan help migrate
